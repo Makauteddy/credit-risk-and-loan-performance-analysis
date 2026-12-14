@@ -70,7 +70,7 @@ Part-time employees have the highest default rate at **27.69%**, followed by sel
 #### 7. How does years_employed  affect default risk? 
 <img width="512" height="296" alt="image" src="https://github.com/user-attachments/assets/5875a4c1-5fe0-4366-b2f3-03ad1da10ff2" />
 
-<img width="485" height="303" alt="image" src="https://github.com/user-attachments/assets/7e0f804a-9f3c-496a-8607-8fbeaae5219b" />
+<img width="409" height="93" alt="image" src="https://github.com/user-attachments/assets/86754cc0-7154-46d0-8644-bc4287c6d930" />
 
 The analysis segments borrowers by years of employment (less than 2, 2–5, 5–10, and 10+ years) and calculates the default rate for each group to assess the relationship between employment tenure and loan repayment performance. For the actual business interpretation, please share the query results table so I can identify which employment-tenure category has the highest default risk and explain what this means for the bank.
 
