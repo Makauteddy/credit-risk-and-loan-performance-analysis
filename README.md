@@ -1,4 +1,4 @@
-# credit-risk-and-loan-performance-analysis Using MySQL
+# Credit-risk-and-loan-performance-analysis Using MySQL
 
 ## Project Overview
 This project involved conducting an exploratory credit risk analysis of borrower profiles and loan application data using MySQL to evaluate loan portfolio performance and identify factors associated with loan defaults.
@@ -25,5 +25,16 @@ The analysis was conducted using MySQL, following a structured approach to exami
 ### Overall Loan Portfolio Assessment
 #### 1. What is the default rate?
 <img width="456" height="116" alt="image" src="https://github.com/user-attachments/assets/d79f970d-f411-4399-baa5-e37f0b58b415" />
+<img width="296" height="44" alt="image" src="https://github.com/user-attachments/assets/5dc1140d-83e5-42e9-aa4e-ef33f255af22" />
+The Institution received **601 loan applications, of which 146 resulted in defaults, representing a default rate of 24.29%**. This means approximately 1 in every 4 loans defaulted, indicating significant credit risk and a need to strengthen borrower assessment and loan approval processes.
+#### 2. How does it break down by credit score Range?
+<img width="481" height="338" alt="image" src="https://github.com/user-attachments/assets/dded55bf-9675-4dd6-9bbe-495583c83e57" />
+<img width="420" height="117" alt="image" src="https://github.com/user-attachments/assets/c9bfd0c2-b117-458c-9812-739cb2c29d62" />
+The 520–599 credit score category has the highest default rate at 49.14%, while borrowers scoring 750+ have the lowest rate at 11.69%. This suggests that lower credit scores are associated with higher default risk, meaning the institution should apply stricter credit assessments to lower-scoring applicants while recognizing that higher credit scores do not eliminate default risk.
+### Loan Characteristics Analysis
+#### 3.  Is there a relationship between between borrower's Debt-to-income and likelihood of defaulting?
+<img width="488" height="298" alt="image" src="https://github.com/user-attachments/assets/339baa1e-f699-45a4-acd5-ed1db2c01299" />
+<img width="388" height="117" alt="image" src="https://github.com/user-attachments/assets/d8765766-ba0f-492b-a44a-9a124b0d3037" />
+borrowers with DTI ratios of 50% and above have the highest default rate (31.73%), followed by those in the 40–49% category (25.93%), although the relationship is not consistently increasing across all categories. This suggests that borrowers with higher debt obligations relative to income may pose greater credit risk, meaning the institution should strengthen affordability assessments and closely monitor high-DTI borrowers.
 
 
